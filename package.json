@@ -8,7 +8,7 @@
   "files": ["dist"],
   "publishConfig": { "access": "public" },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc -p tsconfig.build.json",
     "flow-lab": "tsx src/run.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
