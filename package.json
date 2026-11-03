@@ -1,0 +1,19 @@
+{
+  "name": "@dcwt/flow-lab",
+  "version": "0.1.0",
+  "description": "Goal-based agent runs through a web app — not a test suite.",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "bin": { "flow-lab": "./dist/run.js" },
+  "files": ["dist"],
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsc",
+    "flow-lab": "tsx src/run.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": { "yaml": "^2.9.0", "zod": "^4.6.1" },
+  "devDependencies": { "@types/node": "^22.10.2", "tsx": "^4.19.0", "typescript": "^5.9.3", "vitest": "^3.1.0" }
+}
