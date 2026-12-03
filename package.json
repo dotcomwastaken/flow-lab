@@ -1,6 +1,8 @@
 {
   "name": "@dcwt/flow-lab",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/dotcomwastaken/flow-lab.git" },
   "description": "Goal-based agent runs through a web app — not a test suite.",
   "type": "module",
   "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
