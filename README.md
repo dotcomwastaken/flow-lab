@@ -153,3 +153,7 @@ Also exported: `judgeModel`, `describeAntiPatterns`, and the result types
   interpreter.
 - **One run is an anecdote.** The value is in aggregates — runs-to-goal by
   scenario, friction by page.
+
+## License
+
+MIT
