@@ -5,8 +5,8 @@
   "repository": { "type": "git", "url": "git+https://github.com/dotcomwastaken/flow-lab.git" },
   "description": "Goal-based agent runs through a web app — not a test suite.",
   "type": "module",
-  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
-  "bin": { "flow-lab": "./dist/run.js" },
+  "exports": { ".": { "types": "dist/index.d.ts", "default": "dist/index.js" } },
+  "bin": { "flow-lab": "dist/run.js" },
   "files": ["dist"],
   "publishConfig": { "access": "public" },
   "scripts": {
